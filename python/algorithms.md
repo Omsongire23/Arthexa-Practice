@@ -1,0 +1,3 @@
+# Algorithm design
+ATM: check entered PIN; reject invalid amount (nonpositive or not a multiple of 100); reject insufficient balance; deduct and report remaining balance. Dry runs: balance 5000, correct PIN and 2000 => 3000; wrong PIN => unchanged; balance 1000 and 2000 => insufficient.
+Second largest distinct: maintain largest and runner-up, initially None. For each element, if larger than largest then move largest to runner-up; otherwise if strictly smaller than largest and larger than runner-up then update runner-up. For [7,3,9,5] states are (7,None), (7,3), (9,7), (9,7). Output 7. Reject lists without two distinct values. Sequence, selection and iteration are demonstrated.
