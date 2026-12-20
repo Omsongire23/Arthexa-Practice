@@ -1,0 +1,13 @@
+lab-work/
+.env
+.env.*
+*.pem
+*.key
+*.db
+.venv/
+__pycache__/
+*.pyc
+python/
+__pycache__/
+
+python/

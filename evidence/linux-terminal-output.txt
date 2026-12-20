@@ -1,0 +1,212 @@
+(base) om@its-nakul:~/Downloads$ cd Arthexa_Linux_Bash_Python_Practice
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice$ ls
+linux-server-practice
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice$ cd linux-server-practice
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ ls
+LINUX_GUIDE.md  README.md  bash  evidence  python
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ pwd
+/home/om/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ whoami
+om
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ chmod +x bash/*.sh
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ ls -l bash/
+total 52
+-rwxr-xr-x 1 om om  525 Dec 20 05:07 00_setup_lab.sh
+-rwxr-xr-x 1 om om  527 Dec 20 05:07 01_files_permissions.sh
+-rwxr-xr-x 1 om om  367 Dec 20 05:07 02_log_analysis.sh
+-rwxr-xr-x 1 om om  271 Dec 20 05:07 03_health_check.sh
+-rwxr-xr-x 1 om om  459 Dec 20 05:07 04_backup_restore.sh
+-rwxr-xr-x 1 om om  312 Dec 20 05:07 05_process_management.sh
+-rwxr-xr-x 1 om om 1226 Dec 20 05:07 06_local_service.sh
+-rwxr-xr-x 1 om om  469 Dec 20 05:07 07_disk_alert.sh
+-rwxr-xr-x 1 om om  540 Dec 20 05:07 08_incident_report.sh
+-rwxr-xr-x 1 om om  272 Dec 20 05:07 09_project_preflight.sh
+-rwxr-xr-x 1 om om  231 Dec 20 05:07 common.sh
+-rw-r--r-- 1 om om  320 Dec 20 05:07 local_http.py
+-rwxr-xr-x 1 om om  373 Dec 20 05:07 run_all.sh
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/00_setup_lab.sh
+[2026-12-20T11:06:30+05:30] Practice directories created at /home/om/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice/lab-work
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ ls -R lab-work/
+lab-work/:
+backups  logs  practice  reports  restore  site
+
+lab-work/backups:
+
+lab-work/logs:
+app.log
+
+lab-work/practice:
+notes.txt
+
+lab-work/reports:
+
+lab-work/restore:
+
+lab-work/site:
+index.html
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/01_files_permissions.sh
+Mode=600 Owner=om File=/home/om/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice/lab-work/practice/files/renamed.txt
+/home/om/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice/lab-work/practice/notes.txt
+/home/om/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice/lab-work/practice/files/renamed.txt
+/home/om/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice/lab-work/practice/files/original.txt
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/02_log_analysis.sh
+Severity counts
+      2 ERROR
+      2 INFO
+      1 WARN
+Error lines:
+3:2026-12-20 09:02 ERROR Database unavailable
+5:2026-12-20 09:04 ERROR Invalid request
+Total lines:
+5
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/03_health_check.sh
+2026-12-20T11:07:01+05:30
+Linux 7.0.0-48-generic
+ 11:07:01 up 19:13,  1 user,  load average: 1.35, 1.33, 1.20
+               total        used        free      shared  buff/cache   available
+Mem:           6.9Gi       4.1Gi       2.0Gi       706Mi       1.9Gi       2.8Gi
+Swap:          2.0Gi       1.2Gi       775Mi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p8  142G  123G   12G  92% /
+
+Top processes by CPU (names only):
+    PID COMMAND         %CPU %MEM
+  23965 chrome          23.4 10.9
+  33739 chrome           6.7  5.6
+  30098 chrome           1.9  3.5
+  11542 chrome           1.6  5.7
+   9794 gnome-shell      1.4  2.0
+  30425 chrome           1.2  2.4
+  31261 nautilus         1.1  2.5
+  11612 chrome           0.9  1.8
+  30221 chrome           0.9  2.6
+  29228 gnome-terminal-  0.7  0.7
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/04_backup_restore.sh
+practice/
+practice/notes.txt
+practice/files/
+practice/files/renamed.txt
+practice/files/original.txt
+007914c79b85d7802542970b1b8444a5eea1ccffbd990af738551e9efa0c2ee3  /home/om/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice/lab-work/backups/practice.I8YyUqe6.tar.gz
+[2026-12-20T11:07:07+05:30] Backup verified by comparing restored files
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/05_process_management.sh
+    PID    PPID STAT     ELAPSED COMMAND
+  34700   34695 S+         00:00 sleep
+[2026-12-20T11:07:11+05:30] Own background process stopped
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/06_local_service.sh
+Home page: HTTP 200
+Missing page: HTTP 404
+[2026-12-20T11:07:17+05:30] Service checks completed; stopping the training HTTP server
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/07_disk_alert.sh 80
+[2026-12-20T11:07:22+05:30] WARNING: disk usage 92% >= 80%
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/08_incident_report.sh
+TRAINING INCIDENT: application error investigation
+2026-12-20T11:07:27+05:30
+Observed synthetic error events:
+3:2026-12-20 09:02 ERROR Database unavailable
+5:2026-12-20 09:04 ERROR Invalid request
+Filesystem:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p8  142G  123G   12G  92% /
+Next step: correlate database error with service status and configuration in an authorized test environment.
+No real production changes were performed.
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ bash bash/09_project_preflight.sh
+/usr/bin/bash
+/home/om/anaconda3/bin/python3
+/usr/bin/git
+Python 3.13.9
+git version 2.53.0
+test_atm (test_day2.Day2Tests.test_atm) ... ok
+test_atm_errors (test_day2.Day2Tests.test_atm_errors) ... ok
+test_average (test_day2.Day2Tests.test_average) ... ok
+test_bad_inputs (test_day2.Day2Tests.test_bad_inputs) ... ok
+test_bill_examples (test_day2.Day2Tests.test_bill_examples) ... ok
+test_cricket (test_day2.Day2Tests.test_cricket) ... ok
+test_duplicates (test_day2.Day2Tests.test_duplicates) ... ok
+test_empty_average (test_day2.Day2Tests.test_empty_average) ... ok
+test_grades (test_day2.Day2Tests.test_grades) ... ok
+test_second (test_day2.Day2Tests.test_second) ... ok
+test_second_error (test_day2.Day2Tests.test_second_error) ... ok
+test_ticket (test_day2.Day2Tests.test_ticket) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ ls -lh lab-work/reports/
+total 12K
+-rw-rw-r-- 1 om om 816 Dec 20 11:07 health.txt
+-rw-rw-r-- 1 om om 450 Dec 20 11:07 incident.txt
+-rw-rw-r-- 1 om om 171 Dec 20 11:06 log-analysis.txt
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ ls -lh lab-work/reports/
+total 12K
+-rw-rw-r-- 1 om om 816 Dec 20 11:07 health.txt
+-rw-rw-r-- 1 om om 450 Dec 20 11:07 incident.txt
+-rw-rw-r-- 1 om om 171 Dec 20 11:06 log-analysis.txt
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ cat lab-work/reports/log-analysis.txt
+Severity counts
+      2 ERROR
+      2 INFO
+      1 WARN
+Error lines:
+3:2026-12-20 09:02 ERROR Database unavailable
+5:2026-12-20 09:04 ERROR Invalid request
+Total lines:
+5
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ cat lab-work/reports/health.txt
+2026-12-20T11:07:01+05:30
+Linux 7.0.0-48-generic
+ 11:07:01 up 19:13,  1 user,  load average: 1.35, 1.33, 1.20
+               total        used        free      shared  buff/cache   available
+Mem:           6.9Gi       4.1Gi       2.0Gi       706Mi       1.9Gi       2.8Gi
+Swap:          2.0Gi       1.2Gi       775Mi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p8  142G  123G   12G  92% /
+
+Top processes by CPU (names only):
+    PID COMMAND         %CPU %MEM
+  23965 chrome          23.4 10.9
+  33739 chrome           6.7  5.6
+  30098 chrome           1.9  3.5
+  11542 chrome           1.6  5.7
+   9794 gnome-shell      1.4  2.0
+  30425 chrome           1.2  2.4
+  31261 nautilus         1.1  2.5
+  11612 chrome           0.9  1.8
+  30221 chrome           0.9  2.6
+  29228 gnome-terminal-  0.7  0.7
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ cat lab-work/reports/incident.txt
+TRAINING INCIDENT: application error investigation
+2026-12-20T11:07:27+05:30
+Observed synthetic error events:
+3:2026-12-20 09:02 ERROR Database unavailable
+5:2026-12-20 09:04 ERROR Invalid request
+Filesystem:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p8  142G  123G   12G  92% /
+Next step: correlate database error with service status and configuration in an authorized test environment.
+No real production changes were performed.
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ ls -lh lab-work/backups/
+ls -R lab-work/restore/
+total 4.0K
+-rw------- 1 om om 274 Dec 20 11:07 practice.I8YyUqe6.tar.gz
+lab-work/restore/:
+run.bTN216hR
+
+lab-work/restore/run.bTN216hR:
+practice
+
+lab-work/restore/run.bTN216hR/practice:
+files  notes.txt
+
+lab-work/restore/run.bTN216hR/practice/files:
+original.txt  renamed.txt
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ cat lab-work/logs/http.log
+127.0.0.1 - - [20/Dec/2026 11:07:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 11:07:17] code 404, message File not found
+127.0.0.1 - - [20/Dec/2026 11:07:17] "GET /missing HTTP/1.1" 404 -
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$ cat lab-work/logs/http.log
+127.0.0.1 - - [20/Dec/2026 11:07:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 11:07:17] code 404, message File not found
+127.0.0.1 - - [20/Dec/2026 11:07:17] "GET /missing HTTP/1.1" 404 -
+(base) om@its-nakul:~/Downloads/Arthexa_Linux_Bash_Python_Practice/linux-server-practice$
