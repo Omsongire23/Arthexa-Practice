@@ -7,7 +7,3 @@ lab-work/
 .venv/
 __pycache__/
 *.pyc
-python/
-__pycache__/
-
-python/
