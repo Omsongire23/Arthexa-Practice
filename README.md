@@ -34,21 +34,26 @@ Practical implementations completed as part of the Arthexa Foundation Training p
 
 Ubuntu Linux · Bash · Python · Git · GitHub · SSH · VS Code
 
+
 ## Execution
 
-Run Bash practicals:
+### Linux and Bash Practicals
 
 ```bash
+git switch main
+chmod +x bash/*.sh
 bash bash/run_all.sh
 ```
 
-Run Python tests on the `day2` branch:
+### Day 2 Python Practicals
 
 ```bash
+git switch day2
 python3 -m unittest discover -s python -p 'test_*.py' -v
 ```
 
-Practical execution results are available in the `evidence/` directory.
+Practical execution evidence is maintained in the `evidence/` directory.
+
 
 ## Author
 
