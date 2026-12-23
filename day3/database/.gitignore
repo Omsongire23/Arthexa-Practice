@@ -1,0 +1,6 @@
+library.db
+library.db-journal
+library.db-wal
+library.db-shm
+__pycache__/
+*.pyc
