@@ -1,76 +1,406 @@
-<h1 align="center">Arthexa Foundation Training</h1><p align="center">Hands-on exercises in Linux administration, Bash automation, Python, REST APIs, SQLite and testing.</p><p align="center">
-  <a href="#repository-structure">Repository structure</a> ·
-  <a href="#getting-started">Getting started</a> ·
-  <a href="#running-the-exercises">Running the exercises</a>
-</p>Repository structure
-Each training day has its own Git branch. Choose a branch below to browse its exercises on GitHub, or use git switch locally.
-Day	Branch	Exercises
-1	main	Monitor server health, analyse logs, automate backups and check disk usage
-2	day2	Build a bill splitter, validate inputs, generate student reports and run unit tests
-3	day3	Query public APIs, model library loans in SQLite and test the bill splitter with pytest
-The trees below show the key files for each day. All paths start at the repository root.
-Day 1 · Linux and Bash
-main (branch)
+<h1 align="center">Arthexa Foundation Training</h1>
+
+<p align="center">
+  Practical implementations of Linux Administration, Bash Automation,
+  Python Programming, REST APIs, Databases and Software Testing.
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> •
+  <a href="#repository-structure">Repository Structure</a> •
+  <a href="#technologies-used">Technologies</a> •
+  <a href="#getting-started">Getting Started</a> •
+  <a href="#execution">Execution</a> •
+  <a href="#learning-outcomes">Learning Outcomes</a>
+</p>
+
+---
+
+## Overview
+
+This repository documents my practical learning and assignments
+completed as part of the Arthexa Foundation Training program.
+
+The training focuses on developing software engineering fundamentals
+through hands-on implementation, problem-solving, debugging,
+automation and version control.
+
+Each training day is maintained on a dedicated Git branch to keep
+assignments organised and track learning progress.
+
+## Repository Structure
+
+| Day | Branch | Focus Area |
+|:---:|:------:|------------|
+| 01 | [`main`](https://github.com/Omsongire23/Arthexa-Practice/tree/main) | Linux Administration and Bash Automation |
+| 02 | [`day2`](https://github.com/Omsongire23/Arthexa-Practice/tree/day2) | Python Programming and Problem Solving |
+| 03 | [`day3`](https://github.com/Omsongire23/Arthexa-Practice/tree/day3) | REST APIs, Databases and Software Testing |
+
+### Day 01 — Linux and Bash
+
+**Branch:** `main`
+
+```text
+Arthexa-Practice/
+│
 ├── bash/
-│   ├── common.sh              Shared settings and logging
-│   ├── 07_disk_alert.sh       Disk usage threshold check
-│   └── run_all.sh             Runs the lab scripts in sequence
-├── evidence/                  Recorded lab output
-└── README.md                  Training overview
-Day 2 · Python foundations
-day2 (branch)
-└── python/
-    ├── bill_splitter.py       Validates inputs and calculates each share
-    └── test_*.py              Tests discovered by unittest
-Day 3 · APIs, databases and testing
-day3 (branch)
-└── day3/
-    ├── api/
-    │   ├── api_demo.py        Fetches public GitHub profile data
-    │   └── joke_api.py        Extracts a joke from a JSON response
-    ├── database/
-    │   ├── library.py         Creates and populates the library database
-    │   └── queries.sql        Filters, groups and joins library records
-    └── testing/
-        ├── bill_splitter.py   Bill calculation functions under test
-        └── test_bill_splitter.py  Calculation and input tests
-Getting started
-Use a Linux environment with Git, Bash and Python 3. Day 3 also requires the SQLite CLI, Python virtual environment support and internet access for the API requests.
+│   ├── common.sh              # Shared functions and configuration
+│   ├── 07_disk_alert.sh       # Disk usage monitoring
+│   └── run_all.sh             # Execute practical scripts
+│
+├── evidence/                  # Execution evidence
+│
+└── README.md                  # Repository documentation
+```
+
+<details>
+<summary><b>Topics Covered</b></summary>
+
+- Linux commands and file permissions
+- Application log analysis
+- Server health monitoring
+- Backup and recovery
+- Process management
+- HTTP service testing
+- Disk usage monitoring and alerts
+- Incident reporting
+- Bash scripting and automation
+
+</details>
+
+### Day 02 — Python Foundations
+
+**Branch:** `day2`
+
+```text
+Arthexa-Practice/
+│
+├── python/
+│   ├── bill_splitter.py       # Bill calculation and validation
+│   └── test_*.py              # Automated unit tests
+│
+└── README.md                  # Documentation
+```
+
+<details>
+<summary><b>Topics Covered</b></summary>
+
+- Computational thinking
+- Algorithms and problem-solving
+- Functions and modular programming
+- Bill splitter implementation
+- Input validation and exception handling
+- Data modelling and abstraction
+- Time complexity analysis
+- Student marks report
+- Debugging and unit testing
+
+</details>
+
+### Day 03 — Software Engineering Fundamentals
+
+**Branch:** `day3`
+
+```text
+Arthexa-Practice/
+│
+├── day3/
+│   │
+│   ├── api/
+│   │   ├── api_demo.py           # GitHub REST API integration
+│   │   ├── joke_api.py           # External public API integration
+│   │   ├── github_user.json      # Successful API response
+│   │   ├── github_error.json     # Error response
+│   │   └── README.md             # API documentation
+│   │
+│   ├── database/
+│   │   ├── library.py            # SQLite database implementation
+│   │   ├── queries.sql           # SQL queries and JOIN operations
+│   │   ├── .gitignore            # Generated database exclusions
+│   │   └── README.md             # Database documentation
+│   │
+│   └── testing/
+│       ├── bill_splitter.py      # Application under test
+│       ├── test_bill_splitter.py # Automated test cases
+│       ├── code_review.md        # Code review notes
+│       ├── .gitignore            # Environment and cache exclusions
+│       └── README.md             # Testing documentation
+│
+└── README.md                     # Repository documentation
+```
+
+<details>
+<summary><b>Topics Covered</b></summary>
+
+#### REST APIs and HTTP
+
+- Client-server communication
+- HTTP request and response lifecycle
+- GitHub REST API integration
+- Public API integration
+- JSON parsing and data extraction
+- HTTP status codes
+- Exception handling and troubleshooting
+
+#### Databases and SQL
+
+- Relational database design
+- SQLite database connectivity
+- Primary and foreign keys
+- Parameterized queries
+- SQL filtering and sorting
+- Aggregate functions and GROUP BY
+- INNER JOIN operations
+- Referential integrity
+
+#### Software Testing
+
+- Automated unit testing using Pytest
+- Positive and negative testing
+- Boundary value testing
+- Exception handling validation
+- Intentional bug introduction
+- Root cause analysis
+- Regression testing
+- Code review fundamentals
+
+</details>
+
+---
+
+## Technologies Used
+
+| Category | Technologies |
+|----------|--------------|
+| Operating System | Ubuntu Linux |
+| Programming Languages | Python, Bash |
+| Database | SQLite |
+| Query Language | SQL |
+| API Testing | Postman, curl |
+| Testing Frameworks | Pytest, unittest |
+| Version Control | Git, GitHub |
+| Development Tools | VS Code, Nano, Terminal |
+| Data Formats | JSON, Markdown |
+| Connectivity | HTTP, HTTPS, SSH |
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+Ensure the following tools are installed on your system.
+
+- Ubuntu Linux or a compatible Linux distribution
+- Python 3
+- Git
+- SQLite3
+- curl
+- pip
+- Python virtual environment support
+
+### Installation
+
+```bash
+sudo apt update
+
+sudo apt install git python3 python3-pip python3-venv sqlite3 curl -y
+```
+
+### Clone the Repository
+
+```bash
 git clone https://github.com/Omsongire23/Arthexa-Practice.git
+```
+
+```bash
 cd Arthexa-Practice
-Already cloned the repository? Start in its root directory and save any local changes before switching branches.
-Running the exercises
-Day 1 · Run the Linux labs
-Review the scripts before running them in a practice environment. The disk check uses an 80% threshold, so an alert can be an expected result.
+```
+
+### View Available Branches
+
+```bash
+git branch -a
+```
+
+---
+
+## Execution
+
+Run each section from the repository root.
+Save any local changes before switching branches.
+
+### Linux and Bash Practicals
+
+```bash
 git switch main
+
 bash bash/run_all.sh
-Day 2 · Try the bill splitter and run the tests
+```
+
+Review the scripts before execution and use a practice environment.
+
+### Python Practicals
+
+```bash
 git switch day2
+```
+
+Run the bill splitter application.
+
+```bash
 python3 python/bill_splitter.py
+```
+
+Execute automated unit tests.
+
+```bash
 python3 -m unittest discover -s python -p 'test_*.py' -v
-Day 3 · Work through the three exercises
-Switch to the Day 3 branch once. Run each block from the repository root.
+```
+
+### REST API Integration
+
+```bash
 git switch day3
-Public APIs
+```
 
-Compare the HTTP status and JSON fields returned by GitHub and JokeAPI. The joke can change between requests.
+Run the GitHub API integration.
+
+```bash
 python3 day3/api/api_demo.py
+```
+
+Run the external public API integration.
+
+```bash
 python3 day3/api/joke_api.py
-SQLite library
+```
 
-Create library.db in the database directory and run five queries. The final query joins books, members and loans to show who borrowed each book.
-(
-  cd day3/database || exit 1
-  python3 library.py && sqlite3 -header -column library.db < queries.sql
-)
-Automated tests
+An active internet connection is required for API requests.
 
-Run the bill splitter tests in an isolated Python environment. The suite covers valid calculations, zero tips, invalid amounts and fractional group sizes.
-(
-  cd day3/testing || exit 1
-  python3 -m venv .venv
-  .venv/bin/python -m pip install pytest
-  .venv/bin/python -m pytest -v
-)
-Author
-Om Songire · Arthexa Foundation Training
+### SQLite Database
+
+```bash
+git switch day3
+
+cd day3/database
+
+python3 library.py
+```
+
+Execute SQL queries.
+
+```bash
+sqlite3 -header -column library.db < queries.sql
+```
+
+Verify database integrity.
+
+```bash
+sqlite3 library.db "PRAGMA integrity_check;"
+```
+
+Return to the repository root.
+
+```bash
+cd ../..
+```
+
+### Automated Testing
+
+```bash
+git switch day3
+
+cd day3/testing
+```
+
+Create and activate a virtual environment.
+
+```bash
+python3 -m venv .venv
+
+source .venv/bin/activate
+```
+
+Install dependencies.
+
+```bash
+python -m pip install pytest
+```
+
+Execute the complete test suite.
+
+```bash
+python -m pytest -v
+```
+
+Rerun previously failed tests.
+
+```bash
+python -m pytest --lf -v
+```
+
+Deactivate the virtual environment.
+
+```bash
+deactivate
+
+cd ../..
+```
+
+---
+
+## Testing and Validation
+
+The bill splitter test suite covers normal calculations,
+boundary conditions and invalid inputs.
+
+| No. | Test Scenario | Expected Behaviour |
+|:---:|---------------|--------------------|
+| 01 | Normal bill calculation | Correct total |
+| 02 | Zero tip | Original bill amount |
+| 03 | Single person | Full bill amount with tip |
+| 04 | Multiple people | Equal distribution |
+| 05 | Zero people | ValueError |
+| 06 | Negative bill | ValueError |
+| 07 | Negative tip | ValueError |
+| 08 | Tip exceeding 100% | ValueError |
+| 09 | Invalid text input | ValueError |
+| 10 | Fractional number of people | ValueError |
+
+---
+
+## Learning Outcomes
+
+Through these practical assignments, I developed experience in:
+
+- Managing Linux systems through the command line.
+- Automating repetitive tasks using Bash scripts.
+- Writing modular and reusable Python programs.
+- Implementing input validation and exception handling.
+- Integrating external REST APIs.
+- Processing structured JSON responses.
+- Designing relational databases.
+- Writing SQL queries and joining related tables.
+- Developing automated unit tests.
+- Identifying and resolving software defects.
+- Managing source code using Git branches.
+- Maintaining technical documentation.
+
+---
+
+## Author
+
+**Om Songire**
+
+Arthexa Foundation Training
+
+[GitHub Profile](https://github.com/Omsongire23) ·
+[Repository](https://github.com/Omsongire23/Arthexa-Practice) ·
+[Branches](https://github.com/Omsongire23/Arthexa-Practice/branches)
+
+---
+
+<p align="center">
+  <a href="#arthexa-foundation-training">Back to top</a>
+</p>
